@@ -11,19 +11,21 @@
 <body>
 
     <header>
-        <h1>Developpeuse Web FULL STACK</h1>
+        <h1 class="metier">Developpeuse Web FULL STACK</h1>
         
     </header>
 
     <main>
         <section>
-            <img src="maPhoto.png" alt="Photo de profil" width="180" height="200">
+            <img src="maPhoto.png" id="photo" alt="Photo de profil" width="180" height="200">
+
             <h2>Basma IBN-HAJAR</h2>
             <p>Étudiante en Développement Web FULL STACK</p>
         </section>
 
-        <section>
-            <h2>Profil</h2>
+        
+        <section id="profil">
+            <h3 class="présenter profil">Profil</h3>
             <p> Je suis étudiante en formation de Développeuse Web et Web Mobile.
                 Actuellement en reconversion professionnelle, je développe progressivement
                 mes compétences techniques dans le domaine du développement web.
@@ -32,32 +34,31 @@
             </p>
         </section>
 
-        <h2>A propos de moi</h2>
-
-        <section>
-            <h3>Formations</h3>
+        
+        <section id="formation">
+            <h3>A propos de moi</h3>
+            <h4>Formation</h4>
             <ul>
                 <li><strong>Depuis le 23 février 2026 :</strong> Formation Développeur Web et Web Mobile</li>
                 <li><strong>Janvier 2026 à février 2026 :</strong> Formation introduction au code intitulée DigiStart
                 </li>
                 <li><strong>Octobre 2023 à février 2024 :</strong> Formation d’initiation à l’intelligence
                     artificielle,la blockchain et le Web 3.0</li>
-                <li><strong>Novembre 2019 à mars 2020 :</strong> Formation d’assistant comptable</li>
+                <li><strong>Novembre 2019 à mars 2020 :</strong> Formation d’assistante comptable</li>
                 <li><strong>2016 :</strong> Licence en comptabilité, finance et audit</li>
             </ul>
 
     
-            <h3>Expériences</h3>
+            <h4 id="Experience">Experience</h4>
             <ul>
-                <li><strong>Depuis décembre 2022 :</strong> Chargée d’assistance à l'assurance </li>
+                <li><strong>Depuis décembre 2022 :</strong> Chargée d’assistance à l'assurance</li>
+                <li><strong>Février 2020 à Mars 2020:</strong> Stage au sein d'un cabinet d'expertise comptale </li>
                 <li><strong>Février 2018 à mai 2018 :</strong> Stage au sein d’un cabinet d’expertise</li>
-                <li><strong>Mars 2016 à mai 2016 :</strong> Stage au sein de la Trésorerie Générale du Royaume
-                </li>
-                <li><strong>Janvier 2017 à juillet 2017 :</strong> Téléconseillère au sein du centre d’appel Big Phone
-                </li>
+                <li><strong>Janvier 2017 à juillet 2017 :</strong> Téléconseillère au sein du centre</li>
+                <li><strong>Mars 2016 à mai 2016 :</strong> Stage au sein de la Trésorerie Générale du Royaume</li>
             </ul>
 
-            <h3>Atouts</h3>
+            <h4 id="Atouts">Atouts</h4>
             <ul>
                 <li>Rigueur</li>
                 <li>Résolution de problème</li>
@@ -72,7 +73,7 @@
             </ul>
 
     
-            <h3>Bureautique</h3>
+            <h4 id="Bureautique">Bureautique</h4>
             <ul>
                 <li>Web Assur</li>
                 <li>Sage Comptabilité 100</li>
@@ -83,7 +84,7 @@
             </ul>
 
     
-            <h3>Langues</h3>
+            <h4 id="Langues">Langues</h4>
             <ul>
                 <li>Français : courant</li>
                 <li>Anglais : perfectible, en cours d’apprentissage</li>
@@ -95,8 +96,8 @@
             <h3>Centres d’intérêt</h3>
             <ul>
                 <li>Lecture</li>
-                <li>Navigation sur internet</li>
-                <li>Influence sur les réseaux sociaux</li>
+                <li>Veille digitale</li>
+                <li>Création de contenu</li>
                 <li>Danse</li>
                 <li>Équitation</li>
                 <li>Voyages</li>
@@ -106,18 +107,18 @@
         <br>
         <br>
         <section id="contact" class="contact">
-            <h2>Contact</h2>
-            <p>Téléphone : 0753445439</p>
+            <h3>Contact</h3>
+            <p>Téléphone : 06 52 59 93 93 </p>
             <p>Email : basma.ibnhajar.pro@gmail.com</p>
             <p>N'hésitez pas à me laisser un message.</p>
 
             <form>
-            <label for="Name">Nom</label>
+            <label for="name">Nom</label>
             <input type="text" id="name"name="name">    
             <br>
             <br>
-            <label for="Message"></label>
-            <textarea rows="5"  cols="30"></textarea>
+            <label for="message">Message</label>
+            <textarea rows="5" id="message" cols="30"></textarea>
             <br>
             <br>
             <button>Envoyer</button>
@@ -128,9 +129,9 @@
             <ul>
                 <li><a href="#profil">Profil</a></li>
                 <li><a href="#formation">Formation</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#atouts">Atouts</a></li>
-                <li><a href="#langues">Langues</a></li>
+                <li><a href="#Experience">Experience</a></li>
+                <li><a href="#Atouts">Atouts</a></li>
+                <li><a href="#Langues">Langues</a></li>
                 <li><a href="#Bureautique">Bureautique</a></li>
             </ul>
         </nav>
