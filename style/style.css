@@ -1,6 +1,7 @@
 body {
-  background-color: #f4f4f4;
-  margin: 8;
+  background-color: #BBE0FC;
+  margin: 8px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 #contact h1 { 
@@ -8,12 +9,22 @@ body {
       text-align: center; 
 }
 
-#photo {
+#photo-de-profil {
   display: block;
-  margin-left: auto;
-  margin-right: auto;
-  border-radius: 80px;
-  
+  margin: 20px auto;
+  width:  300px ;
+  height: 200;
+  border-radius: 50px;
+  object-fit: cover;
+
+}
+
+.carte {
+  padding: 40px;
+  margin: 40px;
+  border-radius: 20px;
+  color: #010518;
+
 }
 
 sh1, h2, h3 {
@@ -104,4 +115,37 @@ li {font-size: 16px ;
 #contact button:hover {
   background-color: #056970
 
+}
+
+
+@media screen and (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  #photo-de-profil {
+    width: 140px;
+    height: 140px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  h1, h2, h3, h4, p, li {
+    text-align: center;
+  }
 }
