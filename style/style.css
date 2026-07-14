@@ -1,151 +1,481 @@
+/* =========================
+   RÉGLAGES GÉNÉRAUX
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-  background-color: #BBE0FC;
-  margin: 8px;
-  font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f3f4;
+    color: #302a2c;
+    line-height: 1.6;
 }
 
-#contact h1 { 
-      padding: 80px 40px;
-      text-align: center; 
+main {
+    width: min(1100px, 90%);
+    margin: 0 auto;
 }
 
-#photo-de-profil {
-  display: block;
-  margin: 20px auto;
-  width:  300px ;
-  height: 200;
-  border-radius: 50px;
-  object-fit: cover;
-
+section {
+    margin: 35px 0;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(90, 54, 65, 0.1);
 }
 
-.carte {
-  padding: 40px;
-  margin: 40px;
-  border-radius: 20px;
-  color: #010518;
-
+h1,
+h2,
+h3,
+h4 {
+    color: #633d49;
 }
 
-sh1, h2, h3 {
-  font-family: Arial;
+h2 {
+    margin-bottom: 8px;
+    font-size: 32px;
 }
 
-strong {font-size: normal
-
+h3 {
+    margin-bottom: 18px;
+    font-size: 27px;
 }
 
+h4 {
+    margin-top: 30px;
+    margin-bottom: 14px;
+    font-size: 21px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 22px;
+}
 
 li {
-  font-size: 16px;
-  font-weight: normal;
+    margin-bottom: 10px;
 }
 
 strong {
-  font-weight: bold;
+    color: #754c59;
+}
+
+/* =========================
+   EN-TÊTE
+========================= */
+
+header {
+    min-height: 520px;
+    padding: 80px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+
+    background: linear-gradient(135deg, #5c3944, #a47583);
+    color: white;
 }
 
 .metier {
-  text-align: center; 
+    max-width: 600px;
+    color: white;
+    font-size: clamp(38px, 6vw, 70px);
+    line-height: 1.1;
+    text-transform: uppercase;
 }
 
-li {font-size: 16px ;
+#photo-de-profil {
+    width: 300px;
+    height: 370px;
 
+    object-fit: cover;
+    object-position: center top;
+
+    border: 7px solid rgba(255, 255, 255, 0.8);
+    border-radius: 45% 45% 20px 20px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
 }
 
-#contact h2 {
-  font-size: 13px;
-  margin-bottom: 15px;
-}
+/* =========================
+   PRÉSENTATION
+========================= */
 
-#contact p {
-  font-size: 18px;
-  margin-bottom: 30px;
-  color: #010518;
-}
-
-#contact form {
-  max-width: 600px;
-  margin: 0 auto;
-  text-align: left;
-  background-color: #FEE7E7;
-  padding: 30px;
-  border-radius: 12px;
-}
-
-#contact label {
-  display: block;
-  margin-bottom: 10px;
-  font-weight: bold;
-
-}
-  
-#contact {
-  text-align: center;
-  padding: 40px 20px;
-}
-
-#contact input,
-#contact textarea {
-  width: 100%;
-  padding: 12px;
-  margin-bottom: 40px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 16px;
-  box-sizing: border-box;
-}
-
-#contact textarea {
-  min-height: 150px;
-  resize: vertical;
-}
-
-#contact button {
-  background-color: black#056970;
-  color: #011718;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 8px;
-  font-size: 16px;
-  cursor: pointer;
-  text-align: center;
-}
-
-#contact button:hover {
-  background-color: #056970
-
-}
-
-
-@media screen and (max-width: 768px) {
-  body {
-    padding: 10px;
-  }
-
-  section {
-    padding: 15px;
-    margin-bottom: 15px;
-  }
-
-  nav ul {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 0;
-  }
-
-  #photo-de-profil {
-    width: 140px;
-    height: 140px;
-  }
-
-  img {
-    max-width: 100%;
-    height: auto;
-  }
-
-  h1, h2, h3, h4, p, li {
+main > section:first-child {
     text-align: center;
-  }
+    margin-top: 45px;
+}
+
+main > section:first-child p {
+    color: #755e65;
+    font-size: 18px;
+}
+
+#profil {
+    border-left: 6px solid #8c5b69;
+}
+
+/* =========================
+   CARTES ET PARCOURS
+========================= */
+
+.carte {
+    scroll-margin-top: 25px;
+}
+
+#formation ul {
+    display: grid;
+    gap: 10px;
+}
+
+#formation li {
+    padding: 14px 18px;
+
+    border-left: 4px solid #a47583;
+    border-radius: 8px;
+
+    background-color: #faf6f7;
+    list-style-position: inside;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+#formation li:hover {
+    transform: translateX(7px);
+    background-color: #f2e4e8;
+}
+
+#atouts + ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-left: 0;
+}
+
+#atouts + ul li {
+    padding: 9px 15px;
+
+    border-radius: 30px;
+    background-color: #ead7dc;
+    color: #5c3944;
+
+    list-style: none;
+    font-weight: bold;
+}
+
+#bureautique + ul,
+#langues + ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding-left: 0;
+}
+
+#bureautique + ul li,
+#langues + ul li {
+    padding: 12px;
+
+    border-radius: 10px;
+    background-color: #f7edef;
+
+    list-style: none;
+}
+
+/* =========================
+   CENTRES D’INTÉRÊT
+========================= */
+
+main > section:nth-of-type(4) ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-left: 0;
+}
+
+main > section:nth-of-type(4) li {
+    padding: 10px 18px;
+
+    border: 1px solid #cbaeb7;
+    border-radius: 30px;
+
+    list-style: none;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+main > section:nth-of-type(4) li:hover {
+    transform: translateY(-4px);
+    background-color: #754c59;
+    color: white;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    background: linear-gradient(135deg, #5c3944, #754c59);
+    color: white;
+}
+
+.contact h3 {
+    color: white;
+}
+
+.contact form {
+    max-width: 650px;
+    margin-top: 25px;
+    padding: 25px;
+
+    border-radius: 14px;
+    background-color: white;
+    color: #302a2c;
+}
+
+.contact label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #cbb9bf;
+    border-radius: 9px;
+    outline: none;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #754c59;
+    box-shadow: 0 0 0 3px rgba(117, 76, 89, 0.15);
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.contact button {
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #754c59;
+    color: white;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.contact button:hover {
+    transform: translateY(-3px);
+    background-color: #4f3039;
+}
+
+.message-confirmation {
+    margin-top: 15px;
+    color: #236b43;
+    font-weight: bold;
+}
+
+.message-erreur {
+    margin-top: 15px;
+    color: #b42318;
+    font-weight: bold;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    position: sticky;
+    bottom: 15px;
+    z-index: 100;
+
+    margin: 30px auto;
+    padding: 14px 20px;
+
+    border-radius: 50px;
+    background-color: rgba(79, 48, 57, 0.95);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+    padding-left: 0;
+}
+
+nav li {
+    margin: 0;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f2cfd8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: 40px;
+    padding: 25px;
+
+    border-radius: 15px 15px 0 0;
+    background-color: #3d282e;
+    color: white;
+
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =========================
+   ANIMATION JAVASCRIPT
+========================= */
+
+section {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   TABLETTE
+========================= */
+
+@media screen and (max-width: 850px) {
+    header {
+        min-height: auto;
+        padding: 70px 6%;
+
+        flex-direction: column-reverse;
+        gap: 35px;
+
+        text-align: center;
+    }
+
+    .metier {
+        font-size: clamp(35px, 8vw, 55px);
+    }
+
+    #photo-de-profil {
+        width: 250px;
+        height: 310px;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    #bureautique + ul,
+    #langues + ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 550px) {
+    main {
+        width: 94%;
+    }
+
+    header {
+        padding: 55px 5%;
+    }
+
+    .metier {
+        font-size: 34px;
+    }
+
+    #photo-de-profil {
+        width: 210px;
+        height: 260px;
+    }
+
+    section {
+        margin: 22px 0;
+        padding: 20px;
+        border-radius: 13px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 19px;
+    }
+
+    #formation li {
+        padding: 12px;
+    }
+
+    nav {
+        position: static;
+        border-radius: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .contact form {
+        padding: 18px;
+    }
 }
